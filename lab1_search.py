@@ -6,7 +6,6 @@ from typing import List, Tuple, Optional, Iterable, Set, Dict
 import sys
 import heapq
 
-# Orientation IDs
 N, NE, E, SE, S, SW, W, NW = range(8)
 ORI_TO_VEC = {
     N:  (-1,  0),
@@ -238,7 +237,7 @@ def main():
         description="Lab1 Search Algorithms: BFS, DFS, A*"
     )
     p.add_argument('-i', '--input', required=True,
-                   help='Path to map file (format: Section 4.1).')
+                   help='Path to map file.')
     p.add_argument('-a', '--algo', default='bfs',
                    choices=['bfs', 'dfs', 'astar'],
                    help='Algorithm: bfs | dfs | astar (default: bfs)')
